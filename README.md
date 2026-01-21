@@ -1,3 +1,6 @@
+应用下载：https://github.com/979569650/Win_RiLi/releases/tag/first
+
+
 RiLi 日历应用开发与发布指南
 ================================
 
