@@ -1,0 +1,10 @@
+/.npm-cache/
+/release/
+
+/src/RiLi.App/bin/
+/src/RiLi.App/obj/
+/src/RiLi.App/wwwroot/
+
+/src/RiLi.Web/node_modules/
+/src/RiLi.Web/dist/
+
